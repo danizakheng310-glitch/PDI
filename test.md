@@ -8,7 +8,7 @@
 | Club organizers / committees | High | Medium | A clean calendar layout so they don't accidentally schedule major events on top of each other. | Drop a message in their main organizer group chat or invite them to look at our initial interface drafts. |
 | Campus life administrators | Medium | High | A way to monitor new club approvals and make sure room bookings comply with university rules. | Schedule a brief meeting during office hours or send a structured email update to our faculty advisor. |
 | The client / Professor | High | High | A project that actually works, well-structured C++ code, and clear documentation that shows we followed instructions. | Regular check-ins during weekly lab sessions and formal milestone demonstrations. |
-*Institute IT staff* 
+-Institute IT staff
 | Low | High | Reassurance that our app won't hog local server resources or compromise student data privacy. | Submit a quick system overview document or ask them for their standard security guidelines. |
 
 
